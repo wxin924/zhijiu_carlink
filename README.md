@@ -2,7 +2,7 @@
 
 在安卓手机上预览和操作车联画面，也可以通过 AirPlay 把画面和声音投到车机。支持本机直连和双手机无线中转。
 
-**[下载 Android 安装包 · v0.11.25](https://github.com/wxin924/zhijiu_carlink/releases/download/v0.11.25/Zhijiu-CarLink-0.11.25.apk)**　·　[版本说明](https://github.com/wxin924/zhijiu_carlink/releases/tag/v0.11.25)
+**[下载 Android 安装包 · v0.11.26](https://github.com/wxin924/zhijiu_carlink/releases/download/v0.11.26/Zhijiu-CarLink-0.11.26.apk)**　·　[版本说明](https://github.com/wxin924/zhijiu_carlink/releases/tag/v0.11.26)
 
 适用于 Android 8.0 及以上版本。请停车后完成安装、配对和操作测试。车机投屏需要接收端支持 AirPlay 屏幕镜像。
 
@@ -15,6 +15,17 @@
 | iPhone 通过备用机投屏 | 只装在安卓备用机上 | 无线中转 → 苹果手机，需要自备配件身份 |
 
 **首次安装**　下载上方 APK，在手机上打开，按系统提示完成安装。请从 Releases 选择以 `.apk` 结尾的文件。公开版使用独立签名，无法直接覆盖签名不同的个人版。卸载旧版会清除本机设置和已导入的文件，请先确认可恢复。
+
+## 检查更新
+
+**从 0.11.25 公开版升级**　请先手动下载本页顶部的 0.11.26 APK，点开后选择更新，保留原有设置。0.11.26 起可在应用内更新。
+
+1. 停车后，确保手机能访问 GitHub。若车机热点没有互联网，请先切换到可联网的网络。
+2. 在首页点右上角「⋯ → 检查更新」。应用只在手动检查时查询本仓库的最新正式版，无需登录 GitHub。
+3. 有新版时，核对版本、大小和更新说明，再点「下载更新」。可以取消下载。完成后应用会核对文件大小、SHA-256、包名、版本和签名。
+4. 点「安装更新」。首次安装如有提示，请在系统设置中允许智韭车联「安装未知应用」，返回后确认系统安装。安装会中断车联，完成后重新打开应用。安装权限可随时在系统设置中关闭。
+
+若提示签名不同，请通过原安装渠道更新。个人版无法直接覆盖为公开版。若网络请求受限，请稍后重试，或从 [GitHub Releases](https://github.com/wxin924/zhijiu_carlink/releases/latest) 手动下载。
 
 ## 一部安卓手机直连
 
@@ -81,8 +92,8 @@
 
 ## 安装包校验
 
-- 包名 `com.zhijiu.carlink`，版本 `0.11.25`，版本号 `84`
-- APK SHA-256 `90589257abae398f63bb5d886a0e4dd61dbf2b10a2b080a47eeab880059901bc`
+- 包名 `com.zhijiu.carlink`，版本 `0.11.26`，版本号 `85`
+- APK SHA-256 `30a2ac2181f73dda1eb36f66f8fbdcf5a348e19cf862b216adea4e968d197ae2`
 - 签名证书 SHA-256 `8174c2487bf5ef0465c61e56dbb1183024410976f9634dd1b656b58525c1ba2b`
 
 本仓库提供 Android 安装包和中文使用说明。第三方组件及许可证见应用内「更多选项 → 开源声明」。
