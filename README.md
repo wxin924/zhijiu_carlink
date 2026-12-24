@@ -10,7 +10,7 @@
 | 平台 | 版本 | 下载 |
 | --- | --- | --- |
 | Android | 0.11.26 公开版 | [APK](https://github.com/wxin924/zhijiu_carlink/releases/download/v0.11.26/Zhijiu-CarLink-0.11.26.apk) |
-| iOS | 0.2.1 未签名版 | [IPA](https://github.com/wxin924/zhijiu_carlink/releases/download/ios-v0.2.1/Zhijiu-CarLink-iOS-0.2.1-unsigned.ipa) |
+| iOS | 0.2.3 未签名版 | [IPA](https://github.com/wxin924/zhijiu_carlink/releases/download/ios-v0.2.3/Zhijiu-CarLink-iOS-0.2.3-unsigned.ipa) |
 
 [查看全部 Releases](https://github.com/wxin924/zhijiu_carlink/releases)
 
@@ -28,7 +28,7 @@
 
 - **车机屏幕不能直接控制手机。** 智己车机的手机镜像使用 AirPlay，当前连接只负责投送画面和声音，不提供触摸事件回传。因此车机屏幕可以显示投屏内容，但点按不会操作来源手机。请使用手机「全屏预览」、手机「触摸板」、蓝牙鼠标或已配对的 Beauty-R1 遥控器。
 - **超大屏分辨率 4320 × 720 是请求值。** 不同手机、CarLife / CarWith 版本、手机编解码器和车机可能返回不同尺寸，例如 1920 × 720。应用会显示实际协商画布和视频尺寸。
-- **iOS IPA 未签名。** 需要自行签名。更换包名或清空数据后，配件身份和 Wi-Fi 记录可能需要重新配置。
+- **iOS IPA 未签名。** 需要自行签名。0.2.3 已内置配件认证文件并自动加载，首页不显示配件身份管理入口。更换包名后需要重新保存 Wi-Fi 设置。
 - **iOS 版使用非公开系统接口。** 系统升级可能影响 CarPlay 连接。
 - **Beauty-R1 独占需要 Shizuku。** 普通触摸板和蓝牙鼠标不需要 Shizuku。
 
@@ -64,7 +64,7 @@
 
 ### iPhone 来源
 
-这是实验功能。公开版不包含配件证书、私钥或激活码。需要自行提供获授权且匹配的 `certificate.p7b` 和 `identity.pk8`。
+这是实验功能。Android 公开版不包含配件证书、私钥或激活码，需要自行提供获授权且匹配的 `certificate.p7b` 和 `identity.pk8`。
 
 1. iPhone 和中转机打开蓝牙、Wi-Fi、Siri，并完成蓝牙配对。
 2. 中转机选择「无线中转 → 苹果手机」。
@@ -101,12 +101,12 @@ Android 0.11.26 起可在「更多选项 → 检查更新」获取 GitHub 最新
 
 iOS IPA 未签名，需要使用自己的签名和侧载工具安装。应用标识为 `com.zhijiu.carlink`，实时活动扩展标识为 `com.zhijiu.carlink.ProjectionWidget`。
 
-旧版的钥匙串和偏好设置不会自动迁移，需要重新导入配件身份并保存 Wi-Fi。
+0.2.3 公开版已内置配件认证文件，首次打开会自动加载，无需手动导入。从更早的旧标识版本升级时，需要重新保存 Wi-Fi 设置。
 
 ### 使用
 
 1. 车机打开手机镜像，iPhone 加入车辆热点并允许本地网络访问。
-2. 导入获授权的 `.p7b` 证书和 `.pk8` 私钥。
+2. 点「Wi-Fi 与网络」保存车辆热点信息。
 3. 点「开始连接」，成功出画后可用全屏预览和 AirPlay 投屏。
 4. 车机直连出画后打开触摸板，支持横竖屏、单指移动、轻点和双指滑动。
 
@@ -114,6 +114,6 @@ iOS 版不包含 Beauty-R1 遥控器独占功能。
 
 ## 隐私与许可
 
-公开安装包不包含个人配件身份、私钥、激活码或设备日志。Android 与 iOS 工程包含 AGPL-3.0-only 组件，第三方声明随项目提供。
+Android 公开安装包不包含个人配件身份、私钥、激活码或设备日志。iOS 0.2.3 公开版已内置连接所需的 MFi 认证文件。Android 与 iOS 工程包含 AGPL-3.0-only 组件，第三方声明随项目提供。
 
 反馈问题时，请附上手机型号、系统版本、连接方式和「连接诊断」中的请求尺寸、协商画布与视频尺寸。分享截图前请遮盖网络地址、设备标识和配对信息。
